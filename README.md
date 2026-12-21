@@ -1,8 +1,10 @@
 ## 👋 About me
 
-Full-stack Developer driven by curiosity and a hands-on approach to learning, i started my journey in software development on the **back-end**, building APIs and learning how to structure reliable, maintainable systems. Over time, I expanded into **front-end** and **mobile**, which gave me a broader view of how products are built from end to end.
-Today I enjoy working across the whole stack, from the user interface to business rules and data persistence, always focused on **clean code** and **good engineering practices**.</br>
-I use **AI as a tool** to help me achieve both: reviewing and refactoring code, questioning design decisions and applying best practices, always supervising what it suggests.
+Full-Stack Developer with a B.S. in Computer Science and currently pursuing a postgraduate specialization in Cloud-Native Architecture and Platform Engineering, focused on building scalable web, mobile applications, and REST APIs with clean code and strong engineering practices.
+
+Working across front-end, back-end, and infrastructure, I build with TypeScript, Node.js, NestJS, React, React Native, and Java with Spring Boot, alongside relational databases (PostgreSQL and MySQL), Docker, Kubernetes, Terraform, and CI/CD with GitHub Actions. I am also deepening my understanding of core AWS cloud concepts and preparing for the AWS Certified Cloud Practitioner exam.
+
+I enjoy turning business logic into reliable systems—working with data modeling, authentication, asynchronous processing, and delivery automation—and documenting my projects and learnings along the way.
 
 <br clear="right">
 
